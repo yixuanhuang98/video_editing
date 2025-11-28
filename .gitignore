@@ -1,0 +1,8 @@
+videos/*
+*.mp4
+.DS_Store
+.python-version
+MUJOCO_LOG.TXT
+**/auto_*.xml
+uv.lock
+logs
